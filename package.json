@@ -1,0 +1,22 @@
+{
+  "name": "vision_query",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@huggingface/inference": "^4.13.0",
+    "@upstash/semantic-cache": "^1.0.5",
+    "@upstash/vector": "^1.2.2",
+    "tesseract.js": "^6.0.1"
+  }
+}

@@ -1,0 +1,7 @@
+import { env } from "bun";
+
+export const ENV = {
+    UPSTASH_VECTOR_REST_URL: env.UPSTASH_VECTOR_REST_URL!,
+    UPSTASH_VECTOR_REST_TOKEN: env.UPSTASH_VECTOR_REST_TOKEN!,
+    GEMINI_API_KEY: env.GEMINI_API_KEY!,
+}
